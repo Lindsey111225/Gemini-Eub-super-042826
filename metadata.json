@@ -1,0 +1,6 @@
+{
+  "name": "MDPass 醫材查驗登記文件判定系統",
+  "description": "基於法規邏輯引擎的醫療器材許可證申請文件清單產生器，支援 JSON 規則匯入匯出與動態邏輯調整。",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
